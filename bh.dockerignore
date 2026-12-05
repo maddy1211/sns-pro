@@ -1,0 +1,11 @@
+.env
+serviceAccountKey.json
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.git/
+.gitignore
+data/*.json
+tests/
+*.log
